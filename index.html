@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Anastasia Nyame Boateng!</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="background-animation">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <main class="container">
+        <section class="hero" id="hero">
+            <h2 class="pre-title">Wishing a very</h2>
+            <h1 class="title">Happy Birthday</h1>
+            <h1 class="name">Anastasia Nyame Boateng</h1>
+            <p class="subtitle">May your day be filled with joy, laughter, and unforgettable moments.</p>
+
+            <button id="surprise-btn" class="glow-btn">
+                <span>Click for a Surprise!</span>
+                <div class="btn-glow"></div>
+            </button>
+        </section>
+
+        <section class="message-section hidden" id="message-section">
+            <div class="glass-card">
+                <div class="card-content">
+                    <h3>To Anastasia,</h3>
+                    <p>Wishing you the happiest of birthdays! You are a wonderful person and you deserve the world today
+                        and always. May this year bring you closer to all your dreams, filled with endless love and
+                        happiness.</p>
+                    <p>Cheers to another fabulous trip around the sun! 🥂✨</p>
+
+                    <div class="interactive-cake">
+                        <div class="candle" id="candle">
+                            <div class="flame" id="flame"></div>
+                        </div>
+                        <div class="cake-top"></div>
+                        <div class="cake-bottom"></div>
+                        <p class="cake-instruction" id="cake-instruction">Click the flame to blow out the candle!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section hidden" id="gallery-section">
+            <h3 class="gallery-title">Beautiful Memories</h3>
+            <div class="gallery-container">
+                <div class="gallery-card">
+                    <img src="1.jpg" alt="Memory 1">
+                </div>
+                <div class="gallery-card">
+                    <img src="2.jpg" alt="Memory 2">
+                </div>
+                <div class="gallery-card">
+                    <img src="3.jpg" alt="Memory 3">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
